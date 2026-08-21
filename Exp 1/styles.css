@@ -1,0 +1,96 @@
+*{
+    margin:50;
+    padding:10;
+    box-sizing:border-box;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+body{
+    background-color:rgb(255, 246, 235);
+}
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rosybrown;
+    color:rgb(26, 29, 29);
+    padding:15px 50px
+}
+footer{
+    text-align:center;
+    background:rosybrown;
+    color:rgb(55, 17, 14);
+    padding:15px;
+    margin-top:20px
+}
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px
+}
+.logo.c{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    background:rgb(132, 94, 46);
+    color:royalblue;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:28px;
+}
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:50px;
+}
+nav a{
+    text-decoration:solid;
+    color:rgb(55, 17, 14);
+    padding:8px 15px;
+    border-radius:30px
+}
+.active,nav a:hover{
+    background:rgb(16, 12, 7);
+    color:rgb(255, 246, 235)
+}
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:50px
+}
+.hero img{
+    width:420px;
+    border-radius:12px;
+}
+.btn{
+    background:rgb(52, 52, 47);
+    color:rgb(255, 246, 235);
+    padding:10px 20px;
+    border-radius:30px;
+    text-decoration:none
+}
+.features,.books{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:20px;
+    padding:50px
+}
+.form{
+    display:flex;
+    flex-direction:column;
+    gap:5px;
+    padding:120px;
+    width:500px;
+    background:rgb(255, 246, 235);
+    border-radius:12px
+}
+.form input,.form textarea,.form select{
+    padding:10px
+}
+.form button{
+    background:rgb(74, 44, 38);
+    color:rgb(255, 246, 235);
+    padding:10px 20px;
+    border:none
+}
